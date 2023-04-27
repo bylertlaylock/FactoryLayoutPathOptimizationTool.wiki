@@ -1,23 +1,35 @@
 Welcome to the FactoryLayoutPathOptimizationTool wiki!
+
 INTRODUCTION
+
 Welcome to the Factory Layout Path Optimization Tool. Whether for a factory, a warehouse, or another building with AutoCAD files of the layout available, this tool is here to help you calculate shortest path between any two points in the building. 
+
 PURPOSE OF THE TOOL
+
 The Factory Layout Path Optimization Tool aims to assist facility managers, industrial engineers, emergency responders, architects, building occupants, and others in finding the most efficient route based on distance within a building. It is useful in many use cases including large factories, commercial spaces, educational institutes, and other facilities where optimal navigation may be challenging due to the complexity of the building layout. 
+
 KEY FEATURES
+
 •	Import floor plans in AutoCAD
 •	Processing and flattening of paths into graph representations for precise calculations
 •	Selection of start point, end point, and any number of stairwells or other material move points within a layout
 •	Visualization of the shortest path in an interactive 3D plot
+
 SYSTEM REQUIREMENTS
+
 In order to use the tool, your computer must meet the following requirements: 
 •	Operation System: Windows 10, MacOS 10.15 or later. It may work on older system specifications as well. 
 •	 Memory: at least 4 GB of ram recommended 
 •	Storage: at least 100MB of storage required 
 •	Display: 1024x768 or higher resolution monitor or laptop resolution recommended
 •	Peripherals: mouse required
+
 GETTING STARTED
+
 This section will guide you through the process of installing, launching, and setting up properly to successfully use the tool. Following these steps will ensure you have a smooth experience using the tool. 
+
 INSTALLATION AND SETUP (MACOS)
+
 1.	For the purpose of this Senior Project User Manual, you can find the final builds located on the [Dropbox folder](https://olemiss.app.box.com/folder/205151182544). If you are on macOS, you can simply run the executable file. 
  
 Figure 1: DropBox Final Builds
@@ -32,6 +44,7 @@ NOTE: If you are on MacOS, and double click the application, you will not be abl
 2.	Upon launching the application, the main window will appear, presenting you with the user interface and various options to import and process the data. 
 
 INSTALLATION, SETUP, AND LAUNCH (WINDOWS) 
+
 For Windows, installation and setup looks different than on macOS. Windows users will have to run the application through the terminal. First, download the compressed folder located in the Dropbox. It contains images and the Python script you will execute. 
 Your system will need to have Python installed as well as all of the dependencies needed in order to run the application. 
 1.	First, download Python. Ensure that the path variable contains your Python. 
